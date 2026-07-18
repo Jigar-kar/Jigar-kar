@@ -23,11 +23,11 @@ Building clean, scalable, and real-world applications — one widget at a time.
 
 ## 🚀 About Me
 
-I'm a software developer with a primary focus on **Flutter and Firebase**, passionate about writing clean architecture, optimizing performance, and crafting great user experiences. I enjoy turning ideas into fully working, real-time applications.
+I'm a software developer focused on **Flutter and Firebase**, passionate about clean architecture, performance optimization, and building polished user experiences. I enjoy turning ideas into real products and solving practical problems through code.
 
 - 🔭 Currently building cross-platform apps with Flutter & Firebase
-- 🌱 Deepening my knowledge of advanced Flutter architecture & state management
-- 💬 Ask me about Flutter, Dart, Firebase, or REST API integration
+- 🌱 Deepening my knowledge of advanced Flutter architecture and state management
+- 💬 Ask me about Flutter, Dart, Firebase, and REST API integration
 - 📫 Reach me at **jigarkar@gmail.com**
 
 <br/>
