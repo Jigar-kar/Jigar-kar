@@ -216,7 +216,7 @@ Fine management system built with real-time data handling for instant updates an
 
 <div align="center">
 
-<a href="mailto:jigarkar@gmail.com"><img src="https://img.shields.io/badge/Email-jigarkar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:karjigar56@gmail.com"><img src="https://img.shields.io/badge/Email-karjigar56%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/Jigar-kar"><img src="https://img.shields.io/badge/GitHub-Jigar--kar-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
