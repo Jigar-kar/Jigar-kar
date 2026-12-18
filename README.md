@@ -165,9 +165,11 @@ API design, database structure, and real-time synchronization.
 ## Activity
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jigar-kar&bg_color=111516&color=C0C6BF&line=FF895D&point=FAF4E8&area=true&area_color=FF895D&hide_border=true&hide_title=true&radius=8" alt="Contribution activity"/>
-
+  <img
+    width="100%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jigar-kar&theme=github_dark"
+    alt="GitHub contribution activity"
+  />
 </div>
 
 <br/>
