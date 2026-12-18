@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="46" viewBox="0 0 140 46" role="img" font-family="Arial,sans-serif">
+<title>Email me</title>
+<style>
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="140" height="46" rx="10" fill="#FF895D"/>
+<path d="M14 15h21v16H14ZM14 16l10.5 8L35 16" stroke="#111516" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="48" y="29" font-size="17" font-weight="600" fill="#111516">Email me</text>
+</svg>

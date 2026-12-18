@@ -24,7 +24,7 @@
   }
 
   .light {
-    animation: travel 9s ease-in-out infinite;
+    animation: travel 4s ease-in-out both;
   }
 
   @media (prefers-reduced-motion: reduce) {

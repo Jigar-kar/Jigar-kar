@@ -1,222 +1,92 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img src="./assets/banner-dark.svg" width="100%" alt="Jigar Kar — Software Developer">
+</picture>
 
-<img src="./assets/banner.svg" width="100%" alt="Jigar Kar — Software Developer"/>
-
-<br/><br/>
-
-<a href="#about">About</a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="#selected-work">Projects</a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="#toolbox">Stack</a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="#activity">Activity</a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="#contact">Contact ↗</a>
-
-</div>
-
-<br/>
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#selected-work">Projects</a> ·
+  <a href="#toolbox">Stack</a> ·
+  <a href="#activity">Activity</a> ·
+  <a href="#contact">Contact ↗</a>
+</p>
 
 ## About
 
-I'm **Jigar Kar**, a software developer interested in building
-thoughtful digital experiences and reliable applications.
+I’m Jigar. I build cross-platform apps for everyday tasks like taking attendance and tracking fines. I’m especially interested in keeping screens fast and records in sync across devices.
 
-I work across mobile development, backend integration,
-and real-time systems. I care about how software feels to use
-and how easy it is to maintain.
+<a href="mailto:jigarkar@gmail.com"><img src="./assets/status.svg" width="225" alt="Available for collaboration"></a>
 
-<br/>
-
-| | |
-|:---|:---|
-| **Currently building** | Cross-platform applications |
-| **Exploring** | Software architecture and backend systems |
-| **Interested in** | UI design, performance and developer tools |
-| **Available for** | Freelance work and collaborations |
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [College App ↗](https://github.com/Jigar-kar/college-app)
 
-<a href="https://github.com/Jigar-kar/college-app">
-<img src="./assets/college-app.svg" width="100%" alt="College App"/>
-</a>
+Students and teachers can check attendance, exchange messages and receive campus updates in one place.
 
-### College App
+<details>
+<summary>Preview the attendance screen</summary>
 
-A shared platform for students and teachers to manage attendance,
-communication, and campus updates.
+<a href="https://github.com/Jigar-kar/college-app"><img src="./assets/college-app.svg" width="600" alt="Illustrative attendance screen with sample course records"></a>
 
-`Flutter` `Firebase` `Realtime Database`
+The attendance view brings subject records and an overall percentage together. The app also includes an admin panel and push notifications.
 
-[Explore project ↗](https://github.com/Jigar-kar/college-app)
+**Built with** Flutter and Firebase Realtime Database
 
-</td>
+</details>
 
-<td width="50%" valign="top">
+### [Fine Track ↗](https://github.com/Jigar-kar/fine-track)
 
-<a href="https://github.com/Jigar-kar/fine-track">
-<img src="./assets/fine-track.svg" width="100%" alt="Fine Track"/>
-</a>
+Fine Track keeps fine records in sync so users can see changes as they happen.
 
-### Fine Track
+<details>
+<summary>Preview the fine tracker</summary>
 
-A fine management application with real-time record updates
-and centralized tracking.
+<a href="https://github.com/Jigar-kar/fine-track"><img src="./assets/fine-track.svg" width="600" alt="Illustrative dashboard with sample fine amounts"></a>
 
-`Flutter` `Firebase` `Realtime Database`
+This concept view separates pending and collected amounts. The numbers are examples.
 
-[Explore project ↗](https://github.com/Jigar-kar/fine-track)
+**Built with** Flutter and Firebase Realtime Database
 
-</td>
-</tr>
-</table>
+</details>
 
-<p align="right">
-<a href="https://github.com/Jigar-kar?tab=repositories">
-View all repositories ↗
-</a>
-</p>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
+[Browse all repositories ↗](https://github.com/Jigar-kar?tab=repositories)
 
 ## Toolbox
 
-<div align="center">
+<img src="./assets/tech-stack.svg" width="100%" alt="Flutter, Dart, Java, Git, Firebase, Supabase, REST APIs and GitHub">
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,java,html,css,git,github,vscode,androidstudio,postman&perline=6&theme=dark" alt="Development technologies"/>
-
-</div>
-
-<br/>
-
-| Category | Technologies |
-|:---|:---|
-| Mobile | Flutter, Dart |
-| Backend | Firebase, Supabase, REST APIs |
-| Languages | Dart, Java, HTML, CSS |
-| State management | Bloc, Riverpod |
-| Tools | Git, GitHub, VS Code, Android Studio, Postman |
-
-<br/>
+I’m exploring how Bloc and Riverpod handle state changes when a screen receives live updates.
 
 <details>
-<summary><b>How I structure my applications</b></summary>
+<summary>How I structure an app</summary>
 
-<br/>
+<img src="./assets/architecture.svg" width="100%" alt="The UI connects to state management, which uses a repository to access Firebase, Supabase or a REST API">
 
-<img src="./assets/architecture.svg" width="100%" alt="Application architecture"/>
-
-<br/>
-
-I separate the interface, application state, and data access
-so each part can evolve independently.
+I keep data access in a repository so I can change the backend without rewriting the screens.
 
 </details>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## Currently exploring
-
-<table>
-<tr>
-
-<td width="33%" valign="top">
-
-**Architecture**
-
-Modular applications, dependency management, and maintainable code.
-
-</td>
-
-<td width="33%" valign="top">
-
-**State management**
-
-Exploring Bloc and Riverpod for complex application state.
-
-</td>
-
-<td width="33%" valign="top">
-
-**Backend systems**
-
-API design, database structure, and real-time synchronization.
-
-</td>
-
-</tr>
-</table>
-
-<br/>
 
 ## Activity
 
-<div align="center">
-  <img
-    width="100%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jigar-kar&theme=github_dark"
-    alt="GitHub contribution activity"
-  />
-</div>
-
-<br/>
+<a href="https://github.com/Jigar-kar?tab=overview"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jigar-kar&amp;theme=github_dark" width="100%" alt="View Jigar’s contribution history on GitHub"></a>
 
 <details>
-<summary><b>More GitHub statistics</b></summary>
+<summary>Watch the contribution snake</summary>
 
-<br/>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jigar-kar&show_icons=true&hide_border=true&bg_color=111516&title_color=FF895D&text_color=C0C6BF&icon_color=FF895D&ring_color=FF895D" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jigar-kar&layout=compact&hide_border=true&bg_color=111516&title_color=FF895D&text_color=C0C6BF&langs_count=6" alt="Languages"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Jigar-kar&hide_border=true&background=111516&ring=FF895D&fire=FF895D&currStreakLabel=FF895D&sideLabels=C0C6BF&currStreakNum=FAF4E8&sideNums=FAF4E8&dates=8B949E" alt="Contribution streak"/>
-
-</div>
+<img src="https://raw.githubusercontent.com/Jigar-kar/Jigar-kar/output/snake.svg" width="100%" alt="Contribution snake generated daily by GitHub Actions">
 
 </details>
 
-<br/>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
 ## Contact
 
-<div align="center">
+Have a project in mind? Tell me who it’s for and what you’d like to build.
 
-### Have something in mind?
+<a href="mailto:jigarkar@gmail.com"><img src="./assets/email.svg" width="140" alt="Email Jigar"></a>
+<a href="https://github.com/Jigar-kar"><img src="./assets/github.svg" width="140" alt="GitHub profile"></a>
 
-I'm open to interesting projects, collaborations, and conversations.
-
-<br/>
-
-<a href="mailto:jigarkar@gmail.com">
-<img src="https://img.shields.io/badge/Email%20me-FF895D?style=for-the-badge&logo=gmail&logoColor=111516" alt="Email"/>
-</a>
-&nbsp;
-<a href="https://github.com/Jigar-kar">
-<img src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="./assets/footer.svg" width="100%" alt="Jigar Kar"/>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img src="./assets/footer-dark.svg" width="100%" alt="">
+</picture>

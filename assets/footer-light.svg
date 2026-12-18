@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="200"
+     viewBox="0 0 1200 200"
+     role="img">
+
+<title>Jigar Kar — Mountain sunset</title>
+
+<style>
+  @keyframes breathe {
+    0%,100% { opacity: .35; }
+    50% { opacity: .9; }
+  }
+
+  @keyframes sunset {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(14px); }
+  }
+
+  @keyframes waves {
+    0%,100% { transform: translateX(0); }
+    50% { transform: translateX(-24px); }
+  }
+
+  .stars {
+    animation: breathe 5s ease-in-out infinite;
+  }
+
+  .sun {
+    animation: sunset 16s ease-in-out infinite;
+  }
+
+  .land {
+    animation: waves 20s ease-in-out infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+</style>
+
+<defs>
+
+  <path id="wave"
+        d="M-50 125
+           Q80 45 220 108
+           T460 120
+           Q550 80 660 130
+           T900 103
+           Q1050 40 1280 120"/>
+
+  <g id="contours">
+
+    <use xlink:href="#wave"/>
+    <use xlink:href="#wave" y="6"/>
+    <use xlink:href="#wave" y="12"/>
+    <use xlink:href="#wave" y="18"/>
+    <use xlink:href="#wave" y="24"/>
+
+  </g>
+
+</defs>
+
+<rect width="1200" height="200" fill="#FAF4E8"/>
+
+<!-- Stars -->
+
+<g class="stars" fill="#111516">
+
+  <circle cx="70" cy="28" r="1"/>
+  <circle cx="165" cy="52" r="1.3"/>
+  <circle cx="255" cy="32" r="1"/>
+  <circle cx="350" cy="66" r="1.2"/>
+  <circle cx="445" cy="25" r="1"/>
+  <circle cx="510" cy="55" r="1.1"/>
+  <circle cx="680" cy="32" r="1.2"/>
+  <circle cx="775" cy="58" r="1"/>
+  <circle cx="850" cy="26" r="1.3"/>
+  <circle cx="940" cy="53" r="1.1"/>
+  <circle cx="1080" cy="27" r="1.2"/>
+  <circle cx="1140" cy="60" r="1"/>
+
+</g>
+
+<!-- Sunset -->
+
+<circle class="sun"
+        cx="600" cy="105" r="50"
+        fill="#D85326"/>
+
+<!-- Mountains -->
+
+<g class="land">
+
+  <path d="M-50 125
+           Q80 45 220 108
+           T460 120
+           Q550 80 660 130
+           T900 103
+           Q1050 40 1280 120
+           V240 H-50 Z"
+        fill="#FAF4E8"/>
+
+  <g fill="none"
+     stroke="#293737"
+     stroke-width="1">
+
+    <use xlink:href="#contours" opacity=".65"/>
+    <use xlink:href="#contours" y="30" opacity=".40"/>
+    <use xlink:href="#contours" y="60" opacity=".23"/>
+    <use xlink:href="#contours" y="90" opacity=".12"/>
+
+  </g>
+
+</g>
+
+</svg>

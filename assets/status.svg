@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="36" viewBox="0 0 250 36" role="img" font-family="Arial,sans-serif">
+<title>Available for collaboration</title>
+<style>@keyframes blink{to{transform:scale(2);opacity:0}}.ring{transform-origin:20px 18px;animation:blink 2s ease-out 2 forwards}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="250" height="36" rx="18" fill="#182321"/>
+<circle cx="20" cy="18" r="5" fill="#73DBAE"/>
+<circle class="ring" cx="20" cy="18" r="6" fill="none" stroke="#73DBAE"/>
+<text x="37" y="23" fill="#E0F6EA" font-size="16">Available for collaboration</text>
+</svg>

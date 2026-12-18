@@ -31,11 +31,11 @@
   .chart {
     stroke-dasharray: 500;
     stroke-dashoffset: 0;
-    animation: draw 7s ease-in-out infinite alternate;
+    animation: draw 2.6s ease-out both;
   }
 
   .point {
-    animation: pulse 3s ease-in-out infinite;
+    animation: pulse 2s ease-in-out 2;
   }
 
   .row1 {

@@ -22,19 +22,19 @@
   }
 
   .phone {
-    animation: float 7s ease-in-out infinite;
+    animation: float 3s ease-in-out 1;
   }
 
   .progress {
     stroke-dasharray: 264;
     stroke-dashoffset: 34;
-    animation: progress 6s ease-in-out infinite alternate;
+    animation: progress 2.6s ease-out both;
   }
 
   .check {
     stroke-dasharray: 24;
     stroke-dashoffset: 0;
-    animation: check 6s ease-in-out infinite alternate;
+    animation: check 2.6s ease-out both;
   }
 
   .second {
