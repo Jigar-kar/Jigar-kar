@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="40"
+     viewBox="0 0 1200 40">
+
+<style>
+  @keyframes travel {
+    0% {
+      transform: translateX(-180px);
+      opacity: 0;
+    }
+
+    15% {
+      opacity: 1;
+    }
+
+    80% {
+      opacity: 1;
+    }
+
+    100% {
+      transform: translateX(1200px);
+      opacity: 0;
+    }
+  }
+
+  .light {
+    animation: travel 9s ease-in-out infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .light {
+      animation: none;
+      opacity: 0;
+    }
+  }
+</style>
+
+<defs>
+
+  <linearGradient id="base">
+    <stop offset="0%" stop-color="#8B949E" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#8B949E" stop-opacity=".45"/>
+    <stop offset="100%" stop-color="#8B949E" stop-opacity="0"/>
+  </linearGradient>
+
+  <linearGradient id="copper">
+    <stop offset="0%" stop-color="#FF895D" stop-opacity="0"/>
+    <stop offset="70%" stop-color="#FF895D" stop-opacity=".8"/>
+    <stop offset="100%" stop-color="#FF895D" stop-opacity="0"/>
+  </linearGradient>
+
+</defs>
+
+<rect x="0" y="19.5"
+      width="1200" height="1"
+      fill="url(#base)"/>
+
+<g class="light">
+
+  <rect x="0" y="19"
+        width="180" height="2"
+        fill="url(#copper)"/>
+
+  <circle cx="126" cy="20" r="2.5"
+          fill="#FF895D"/>
+
+</g>
+
+</svg>
