@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="300"
+     viewBox="0 0 1000 300"
+     role="img">
+
+<title>Application architecture and data flow</title>
+
+<style>
+  @keyframes flow {
+    from { stroke-dashoffset: 100; }
+    to { stroke-dashoffset: 0; }
+  }
+
+  .data {
+    fill: none;
+    stroke: #FF895D;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-dasharray: 8 92;
+    animation: flow 2.8s linear infinite;
+  }
+
+  .slow {
+    animation-duration: 3.6s;
+  }
+
+  .node {
+    fill: #1B2122;
+    stroke: #3A4442;
+    stroke-width: 1.5;
+  }
+
+  .label {
+    fill: #FAF4E8;
+    font-family: Arial,sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    text-anchor: middle;
+  }
+
+  .sub {
+    fill: #A9B3AE;
+    font-family: Arial,sans-serif;
+    font-size: 13px;
+    text-anchor: middle;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .data {
+      animation: none;
+    }
+  }
+</style>
+
+<rect width="1000" height="300" rx="16" fill="#111516"/>
+
+<!-- Static connection paths -->
+
+<g stroke="#414B49"
+   stroke-width="2"
+   fill="none">
+
+  <path d="M210 150H280"/>
+  <path d="M460 150H530"/>
+  <path d="M710 150H800"/>
+
+  <path d="M710 150H750
+           Q760 150 760 140
+           V70
+           Q760 60 770 60
+           H800"/>
+
+  <path d="M710 150H750
+           Q760 150 760 160
+           V230
+           Q760 240 770 240
+           H800"/>
+
+</g>
+
+<!-- Animated data paths -->
+
+<g>
+
+  <path class="data"
+        d="M210 150H280"/>
+
+  <path class="data"
+        d="M460 150H530"/>
+
+  <path class="data"
+        d="M710 150H800"/>
+
+  <path class="data slow"
+        d="M710 150H750
+           Q760 150 760 140
+           V70
+           Q760 60 770 60
+           H800"/>
+
+  <path class="data slow"
+        d="M710 150H750
+           Q760 150 760 160
+           V230
+           Q760 240 770 240
+           H800"/>
+
+</g>
+
+<!-- Presentation -->
+
+<rect x="30" y="110"
+      width="180" height="80"
+      rx="12"
+      fill="#FF895D"/>
+
+<text x="120" y="146"
+      text-anchor="middle"
+      fill="#111516"
+      font-family="Arial,sans-serif"
+      font-size="17"
+      font-weight="600">Presentation</text>
+
+<text x="120" y="168"
+      text-anchor="middle"
+      fill="#39281F"
+      font-family="Arial,sans-serif"
+      font-size="13">UI &amp; widgets</text>
+
+<!-- State -->
+
+<rect class="node"
+      x="280" y="110"
+      width="180" height="80"
+      rx="12"/>
+
+<text class="label" x="370" y="146">State</text>
+
+<text class="sub" x="370" y="168">Bloc / Riverpod</text>
+
+<!-- Repository -->
+
+<rect class="node"
+      x="530" y="110"
+      width="180" height="80"
+      rx="12"/>
+
+<text class="label" x="620" y="146">Repository</text>
+
+<text class="sub" x="620" y="168">Data access</text>
+
+<!-- Backend -->
+
+<rect class="node"
+      x="800" y="30"
+      width="170" height="60"
+      rx="12"/>
+
+<rect class="node"
+      x="800" y="120"
+      width="170" height="60"
+      rx="12"/>
+
+<rect class="node"
+      x="800" y="210"
+      width="170" height="60"
+      rx="12"/>
+
+<text class="label" x="885" y="66">Firebase</text>
+
+<text class="label" x="885" y="156">Supabase</text>
+
+<text class="label" x="885" y="246">REST API</text>
+
+</svg>
