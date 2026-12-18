@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="600" height="340"
+     viewBox="0 0 600 340"
+     role="img">
+
+<title>Fine Track — Record management preview</title>
+
+<style>
+  @keyframes draw {
+    0%,10% { stroke-dashoffset: 500; }
+    65%,100% { stroke-dashoffset: 0; }
+  }
+
+  @keyframes pulse {
+    0%,100% { opacity: .25; }
+    50% { opacity: 1; }
+  }
+
+  @keyframes enter {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .chart {
+    stroke-dasharray: 500;
+    stroke-dashoffset: 0;
+    animation: draw 7s ease-in-out infinite alternate;
+  }
+
+  .point {
+    animation: pulse 3s ease-in-out infinite;
+  }
+
+  .row1 {
+    animation: enter .8s ease-out .4s both;
+  }
+
+  .row2 {
+    animation: enter .8s ease-out .7s both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+</style>
+
+<defs>
+
+  <pattern id="grid"
+           width="24" height="24"
+           patternUnits="userSpaceOnUse">
+
+    <circle cx="2" cy="2" r=".8"
+            fill="#818A85" opacity=".22"/>
+
+  </pattern>
+
+  <linearGradient id="area"
+                  x1="0" y1="0"
+                  x2="0" y2="1">
+
+    <stop offset="0%"
+          stop-color="#FF895D"
+          stop-opacity=".22"/>
+
+    <stop offset="100%"
+          stop-color="#FF895D"
+          stop-opacity="0"/>
+
+  </linearGradient>
+
+</defs>
+
+<rect width="600" height="340" rx="16" fill="#111516"/>
+<rect width="600" height="340" rx="16" fill="url(#grid)"/>
+
+<text x="28" y="38"
+      fill="#FF895D"
+      font-family="monospace"
+      font-size="15">02 / 02</text>
+
+<!-- Dashboard -->
+
+<rect x="104" y="54"
+      width="392" height="252"
+      rx="18"
+      fill="#191F20"
+      stroke="#394140"/>
+
+<g font-family="Arial,sans-serif">
+
+  <text x="130" y="88"
+        font-size="14"
+        fill="#A9B3AE">Outstanding fines</text>
+
+  <text x="130" y="124"
+        font-size="32"
+        font-weight="600"
+        fill="#FAF4E8">₹ 2,450</text>
+
+  <text x="467" y="88"
+        font-size="12"
+        text-anchor="end"
+        fill="#A9B3AE">This month</text>
+
+</g>
+
+<!-- Chart grid -->
+
+<g stroke="#343C3B" stroke-width="1"
+   stroke-dasharray="3 5">
+
+  <path d="M130 145H470"/>
+  <path d="M130 170H470"/>
+  <path d="M130 195H470"/>
+
+</g>
+
+<!-- Chart area -->
+
+<path d="
+  M130 191
+  L162 177
+  L194 183
+  L226 154
+  L258 166
+  L290 147
+  L322 158
+  L354 136
+  L386 148
+  L418 128
+  L450 139
+  L470 116
+  V207 H130 Z"
+  fill="url(#area)"/>
+
+<!-- Animated chart -->
+
+<path class="chart"
+      d="
+        M130 191
+        L162 177
+        L194 183
+        L226 154
+        L258 166
+        L290 147
+        L322 158
+        L354 136
+        L386 148
+        L418 128
+        L450 139
+        L470 116"
+      fill="none"
+      stroke="#FF895D"
+      stroke-width="3"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+<circle class="point"
+        cx="470" cy="116" r="8"
+        fill="#FF895D" opacity=".3"/>
+
+<circle cx="470" cy="116" r="4"
+        fill="#FF895D"/>
+
+<path d="M130 218H470"
+      stroke="#343C3B"/>
+
+<!-- Records -->
+
+<g font-family="Arial,sans-serif" font-size="14">
+
+  <g class="row1">
+
+    <circle cx="138" cy="241"
+            r="4" fill="#FF895D"/>
+
+    <text x="153" y="246"
+          fill="#E4E8E5">Pending</text>
+
+    <text x="470" y="246"
+          text-anchor="end"
+          fill="#FAF4E8">₹ 2,450</text>
+
+  </g>
+
+  <g class="row2">
+
+    <circle cx="138" cy="272"
+            r="4" fill="#A9B3AE"/>
+
+    <text x="153" y="277"
+          fill="#E4E8E5">Collected</text>
+
+    <text x="470" y="277"
+          text-anchor="end"
+          fill="#FAF4E8">₹ 8,320</text>
+
+  </g>
+
+</g>
+
+<path d="M540 300H570V270"
+      fill="none"
+      stroke="#78817D"
+      stroke-width="1.5"/>
+
+</svg>
