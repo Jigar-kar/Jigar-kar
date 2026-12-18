@@ -1,37 +1,351 @@
-<svg width="1000" height="260" viewBox="0 0 1000 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
-  <title id="t">Jigar Kar</title>
-  <desc id="d">Software developer working with Flutter and Firebase</desc>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1200"
+  height="320"
+  viewBox="0 0 1200 320"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Jigar Kar</title>
+  <desc id="desc">
+    Software Developer with an animated mountain sunrise.
+  </desc>
 
-  <rect width="1000" height="260" fill="#0d1117"/>
+  <style>
+    @keyframes sunrise {
+      0% {
+        transform: translateY(150px);
+        opacity: 0;
+      }
+      100% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
 
-  <!-- identity -->
-  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="64" y="116" font-size="48" font-weight="600" fill="#e6edf3" letter-spacing="-0.5">Jigar Kar</text>
-    <text x="64" y="152" font-size="20" fill="#c9d1d9">Software developer</text>
-    <text x="64" y="184" font-size="16" fill="#8b949e">Flutter and Firebase</text>
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.9; }
+    }
+
+    @keyframes landscape {
+      from { transform: translateX(24px); }
+      to { transform: translateX(0); }
+    }
+
+    .sun {
+      animation: sunrise 3s cubic-bezier(.2,.7,.2,1) both;
+    }
+
+    .name {
+      animation: reveal 1s ease-out both;
+    }
+
+    .role {
+      animation: reveal 1s ease-out 0.3s both;
+    }
+
+    .stars {
+      animation: twinkle 5s ease-in-out infinite;
+    }
+
+    .stars-alt {
+      animation: twinkle 7s ease-in-out infinite reverse;
+    }
+
+    .foreground {
+      animation: landscape 2.5s ease-out both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <defs>
+    <!-- Mountain contour paths -->
+    <path id="ridge1" d="
+      M 480 330
+      L 550 280 590 238 620 212
+      640 198 660 202 685 186
+      710 174 735 160 755 153
+      780 134 800 126 815 119
+      830 124 850 143 870 151
+      890 164 910 178 930 190
+      950 201 970 188 990 167
+      1010 142 1030 126 1050 114
+      1070 108 1090 116 1110 103
+      1130 94 1150 99 1170 86
+      1200 72 1250 60
+    "/>
+
+    <path id="ridge2" d="
+      M 450 350
+      L 510 314 550 286 580 257
+      610 233 635 226 660 231
+      685 217 710 205 735 195
+      760 185 785 181 810 192
+      835 204 860 212 885 224
+      910 231 935 226 960 211
+      985 194 1010 178 1035 163
+      1060 148 1085 139 1110 134
+      1135 120 1160 113 1185 119
+      1210 102 1250 90
+    "/>
+
+    <path id="ridge3" d="
+      M 480 360
+      L 530 330 560 315 590 300
+      620 286 650 265 680 253
+      705 246 730 230 755 218
+      780 215 805 222 830 235
+      855 248 880 255 905 270
+      930 278 955 281 980 271
+      1005 258 1030 244 1055 230
+      1080 221 1105 218 1130 206
+      1155 193 1180 185 1205 179
+      1250 164
+    "/>
+
+    <!-- Reusable contour groups -->
+    <g id="back-lines">
+      <use xlink:href="#ridge1" y="0"/>
+      <use xlink:href="#ridge1" y="6"/>
+      <use xlink:href="#ridge1" y="12"/>
+      <use xlink:href="#ridge1" y="18"/>
+      <use xlink:href="#ridge1" y="24"/>
+    </g>
+
+    <g id="middle-lines">
+      <use xlink:href="#ridge2" y="0"/>
+      <use xlink:href="#ridge2" y="5"/>
+      <use xlink:href="#ridge2" y="10"/>
+      <use xlink:href="#ridge2" y="15"/>
+      <use xlink:href="#ridge2" y="20"/>
+    </g>
+
+    <g id="front-lines">
+      <use xlink:href="#ridge3" y="0"/>
+      <use xlink:href="#ridge3" y="4"/>
+      <use xlink:href="#ridge3" y="8"/>
+      <use xlink:href="#ridge3" y="12"/>
+      <use xlink:href="#ridge3" y="16"/>
+    </g>
+
+    <!-- Fade mountain lines toward the bottom -->
+    <linearGradient
+      id="lineFade"
+      gradientUnits="userSpaceOnUse"
+      x1="0"
+      y1="100"
+      x2="0"
+      y2="340"
+    >
+      <stop offset="0%" stop-color="#dedacc" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#dedacc" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" fill="#111516"/>
+
+  <!-- Stars -->
+  <g fill="#faf4e8" class="stars">
+    <circle cx="590" cy="72" r="1"/>
+    <circle cx="626" cy="28" r="1.2"/>
+    <circle cx="680" cy="85" r=".8"/>
+    <circle cx="720" cy="45" r="1.1"/>
+    <circle cx="758" cy="98" r=".9"/>
+    <circle cx="805" cy="32" r="1.2"/>
+    <circle cx="850" cy="48" r=".8"/>
+    <circle cx="910" cy="18" r="1"/>
+    <circle cx="986" cy="30" r="1.1"/>
+    <circle cx="1055" cy="68" r="1"/>
+    <circle cx="1110" cy="34" r="1.4"/>
+    <circle cx="1175" cy="59" r=".9"/>
   </g>
 
-  <!-- widget inspector panel -->
-  <rect x="592.5" y="30.5" width="343" height="199" rx="12" fill="#161b22" stroke="#30363d"/>
-
-  <!-- selected row -->
-  <rect x="684" y="142" width="236" height="24" rx="4" fill="#58a6ff" fill-opacity="0.12"/>
-
-  <!-- tree guides -->
-  <g stroke="#3d444d" stroke-width="1" fill="none">
-    <path d="M620 66V82H634"/>
-    <path d="M644 90V130M644 106H658M644 130H658"/>
-    <path d="M668 138V202M668 154H682M668 178H682M668 202H682"/>
+  <g fill="#dedacc" class="stars-alt">
+    <circle cx="552" cy="105" r="1"/>
+    <circle cx="615" cy="142" r=".8"/>
+    <circle cx="655" cy="59" r="1"/>
+    <circle cx="698" cy="127" r=".9"/>
+    <circle cx="746" cy="22" r="1"/>
+    <circle cx="790" cy="72" r="1.2"/>
+    <circle cx="828" cy="94" r=".8"/>
+    <circle cx="878" cy="24" r=".8"/>
+    <circle cx="1008" cy="74" r="1"/>
+    <circle cx="1030" cy="24" r=".9"/>
+    <circle cx="1095" cy="88" r="1"/>
+    <circle cx="1150" cy="20" r="1"/>
   </g>
 
-  <!-- tree nodes -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#c9d1d9">
-    <text x="616" y="63">MaterialApp</text>
-    <text x="640" y="87">Scaffold</text>
-    <text x="664" y="111">AppBar</text>
-    <text x="664" y="135">Column</text>
-    <text x="688" y="159" fill="#58a6ff">ProfileHeader</text>
-    <text x="688" y="183">ProjectList</text>
-    <text x="688" y="207">Footer</text>
+  <!-- Animated sun -->
+  <circle
+    class="sun"
+    cx="928"
+    cy="132"
+    r="84"
+    fill="#ff895d"
+  />
+
+  <!-- Distant mountains -->
+  <g>
+    <path
+      fill="#111516"
+      d="
+        M480 330
+        L550 280 590 238 620 212
+        640 198 660 202 685 186
+        710 174 735 160 755 153
+        780 134 800 126 815 119
+        830 124 850 143 870 151
+        890 164 910 178 930 190
+        950 201 970 188 990 167
+        1010 142 1030 126 1050 114
+        1070 108 1090 116 1110 103
+        1130 94 1150 99 1170 86
+        1200 72 1250 60
+        V400 H480 Z
+      "
+    />
+
+    <g
+      fill="none"
+      stroke="#dedacc"
+      stroke-width=".9"
+      stroke-linejoin="round"
+    >
+      <use xlink:href="#back-lines" opacity=".8"/>
+      <use xlink:href="#back-lines" y="30" opacity=".65"/>
+      <use xlink:href="#back-lines" y="60" opacity=".5"/>
+      <use xlink:href="#back-lines" y="90" opacity=".4"/>
+      <use xlink:href="#back-lines" y="120" opacity=".3"/>
+      <use xlink:href="#back-lines" y="150" opacity=".2"/>
+      <use xlink:href="#back-lines" y="180" opacity=".1"/>
+    </g>
   </g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NWMwMTEwMi01Nzc3LTQ2MGEtYTZlNC1mZmM2NDBiNmM2N2EAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaF6Kc9g7DILVb0XSF2ipGNoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyMTA5MDQzZS1mOWI0LTRmZWEtYjU3Ny1mNGRmYWM2MjFjNTlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNox3d/xMBvX+12n2WMGQn5OAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggBBHFVyrjPvRqWlo7q1oCL8MnG7SOtwzIQq8XJw8VnXakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAcJn2CMt9s0cGBXUEjK7gsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDCs5UaaF75gjAQ1Plvc9qGnync8VCcTJpnDZp4tIdFtZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQZ1Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk1YzAxMTAyLTU3NzctNDYwYS1hNmU0LWZmYzY0MGI2YzY3YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE2ZDdlMTFiLWM0ZjItNDBjOC05OWUxLWUxNDFiM2Y0MzNkMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAEEcVXKuM+9GpaWjurWgIvwycbtI63DMhCrxcnDxWddqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggdJ8YFZCdX03UFc6ID8D1xPCoX7sC131PRXzduMYjvnWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg9JJdlgx1c+zIUkPyqua85FfaBD0vWeisKTAGcQaziSF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKp1/NPi9OdOpgRlqBdRNIoawJY4yOV8oa/v6xsRk5bhjoZu4WEepf0NW5oN+icP+r87eIEmSQOApdviTFCoCCs=</c2pa:manifest></metadata></svg>
+
+  <!-- Middle mountains -->
+  <g>
+    <path
+      fill="#111516"
+      d="
+        M450 350
+        L510 314 550 286 580 257
+        610 233 635 226 660 231
+        685 217 710 205 735 195
+        760 185 785 181 810 192
+        835 204 860 212 885 224
+        910 231 935 226 960 211
+        985 194 1010 178 1035 163
+        1060 148 1085 139 1110 134
+        1135 120 1160 113 1185 119
+        1210 102 1250 90
+        V400 H450 Z
+      "
+    />
+
+    <g
+      fill="none"
+      stroke="#dedacc"
+      stroke-width=".85"
+      stroke-linejoin="round"
+    >
+      <use xlink:href="#middle-lines" opacity=".65"/>
+      <use xlink:href="#middle-lines" y="25" opacity=".55"/>
+      <use xlink:href="#middle-lines" y="50" opacity=".45"/>
+      <use xlink:href="#middle-lines" y="75" opacity=".35"/>
+      <use xlink:href="#middle-lines" y="100" opacity=".25"/>
+      <use xlink:href="#middle-lines" y="125" opacity=".18"/>
+      <use xlink:href="#middle-lines" y="150" opacity=".12"/>
+      <use xlink:href="#middle-lines" y="175" opacity=".08"/>
+    </g>
+  </g>
+
+  <!-- Foreground mountains -->
+  <g class="foreground">
+    <path
+      fill="#111516"
+      d="
+        M480 360
+        L530 330 560 315 590 300
+        620 286 650 265 680 253
+        705 246 730 230 755 218
+        780 215 805 222 830 235
+        855 248 880 255 905 270
+        930 278 955 281 980 271
+        1005 258 1030 244 1055 230
+        1080 221 1105 218 1130 206
+        1155 193 1180 185 1205 179
+        1250 164
+        V400 H480 Z
+      "
+    />
+
+    <g
+      fill="none"
+      stroke="#dedacc"
+      stroke-width=".8"
+      stroke-linejoin="round"
+    >
+      <use xlink:href="#front-lines" opacity=".55"/>
+      <use xlink:href="#front-lines" y="20" opacity=".45"/>
+      <use xlink:href="#front-lines" y="40" opacity=".35"/>
+      <use xlink:href="#front-lines" y="60" opacity=".28"/>
+      <use xlink:href="#front-lines" y="80" opacity=".2"/>
+      <use xlink:href="#front-lines" y="100" opacity=".15"/>
+      <use xlink:href="#front-lines" y="120" opacity=".1"/>
+      <use xlink:href="#front-lines" y="140" opacity=".06"/>
+    </g>
+  </g>
+
+  <!-- JK Monogram -->
+  <g
+    transform="translate(80 72)"
+    stroke="#ff895d"
+    stroke-width="5"
+    fill="none"
+  >
+    <path d="M0 15 Q0 24 8 24 T16 15 V0"/>
+    <path d="M25 0 V26 M42 0 L26 13 L42 25"/>
+  </g>
+
+  <!-- Name -->
+  <text
+    class="name"
+    x="76"
+    y="192"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="96"
+    font-weight="400"
+    letter-spacing="-4"
+    fill="#faf4e8"
+  >Jigar Kar</text>
+
+  <!-- Profession -->
+  <text
+    class="role"
+    x="82"
+    y="248"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="28"
+    font-weight="400"
+    fill="#c0c6bf"
+  >Software Developer</text>
+
+</svg>
