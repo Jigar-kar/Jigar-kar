@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="600" height="340"
+     viewBox="0 0 600 340"
+     role="img">
+
+<title>College App — Attendance preview</title>
+
+<style>
+  @keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  @keyframes progress {
+    0%,10% { stroke-dashoffset: 264; }
+    65%,100% { stroke-dashoffset: 34; }
+  }
+
+  @keyframes check {
+    0%,15% { stroke-dashoffset: 24; }
+    45%,100% { stroke-dashoffset: 0; }
+  }
+
+  .phone {
+    animation: float 7s ease-in-out infinite;
+  }
+
+  .progress {
+    stroke-dasharray: 264;
+    stroke-dashoffset: 34;
+    animation: progress 6s ease-in-out infinite alternate;
+  }
+
+  .check {
+    stroke-dasharray: 24;
+    stroke-dashoffset: 0;
+    animation: check 6s ease-in-out infinite alternate;
+  }
+
+  .second {
+    animation-delay: .4s;
+  }
+
+  .third {
+    animation-delay: .8s;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+</style>
+
+<defs>
+
+  <pattern id="grid"
+           width="24" height="24"
+           patternUnits="userSpaceOnUse">
+
+    <circle cx="2" cy="2" r=".8"
+            fill="#818A85" opacity=".22"/>
+
+  </pattern>
+
+</defs>
+
+<rect width="600" height="340" rx="16" fill="#111516"/>
+<rect width="600" height="340" rx="16" fill="url(#grid)"/>
+
+<!-- Background geometry -->
+
+<g fill="none" stroke="#FF895D" opacity=".16">
+
+  <circle cx="300" cy="170" r="128"/>
+  <circle cx="300" cy="170" r="148"/>
+  <circle cx="300" cy="170" r="168"/>
+  <circle cx="300" cy="170" r="188"/>
+
+</g>
+
+<!-- Project number -->
+
+<text x="28" y="38"
+      fill="#FF895D"
+      font-family="monospace"
+      font-size="15">01 / 02</text>
+
+<!-- Phone interface -->
+
+<g class="phone">
+
+  <rect x="192" y="24"
+        width="216" height="340"
+        rx="30"
+        fill="#1B2122"
+        stroke="#495150"
+        stroke-width="2"/>
+
+  <rect x="200" y="32"
+        width="200" height="324"
+        rx="24"
+        fill="#151A1B"/>
+
+  <rect x="274" y="42"
+        width="52" height="5"
+        rx="3" fill="#394140"/>
+
+  <text x="220" y="78"
+        fill="#FAF4E8"
+        font-family="Arial,sans-serif"
+        font-size="17"
+        font-weight="600">Attendance</text>
+
+  <!-- Progress ring -->
+
+  <circle cx="300" cy="143" r="42"
+          fill="none"
+          stroke="#303737"
+          stroke-width="8"/>
+
+  <g transform="rotate(-90 300 143)">
+
+    <circle class="progress"
+            cx="300" cy="143" r="42"
+            fill="none"
+            stroke="#FF895D"
+            stroke-width="8"
+            stroke-linecap="round"/>
+
+  </g>
+
+  <text x="300" y="149"
+        text-anchor="middle"
+        fill="#FAF4E8"
+        font-family="Arial,sans-serif"
+        font-size="23"
+        font-weight="600">87%</text>
+
+  <text x="300" y="207"
+        text-anchor="middle"
+        fill="#A9B3AE"
+        font-family="Arial,sans-serif"
+        font-size="12">Overall attendance</text>
+
+  <!-- Subjects -->
+
+  <g font-family="Arial,sans-serif"
+     font-size="13"
+     fill="#E4E8E5">
+
+    <text x="220" y="243">Mathematics</text>
+    <text x="220" y="277">Computer Science</text>
+    <text x="220" y="311">Physics</text>
+
+  </g>
+
+  <g stroke="#303737">
+
+    <path d="M220 254H380"/>
+    <path d="M220 288H380"/>
+
+  </g>
+
+  <g stroke="#FF895D"
+     stroke-width="2.3"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     fill="none">
+
+    <path class="check"
+          d="M364 238l5 5 10-11"/>
+
+    <path class="check second"
+          d="M364 272l5 5 10-11"/>
+
+    <path class="check third"
+          d="M364 306l5 5 10-11"/>
+
+  </g>
+
+</g>
+
+<!-- Decorative corner -->
+
+<path d="M540 300H570V270"
+      fill="none"
+      stroke="#78817D"
+      stroke-width="1.5"/>
+
+</svg>
